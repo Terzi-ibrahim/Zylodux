@@ -21,7 +21,7 @@ Hi, I'm **İbrahim**. I build web and desktop applications with C# and .NET, fro
 
 - 🔭 Building web and desktop apps with **C#** and **.NET**
 - 🌱 Learning software architecture, design patterns and SOLID
-- ✍️ Writing about software development on my [blog](https://zyloduxblog.com.tr)
+- ✍️ Writing about software development on my [blog](https://zyloduxblog.site)
 - 💼 Open to **full-stack .NET** opportunities
 
 <!-- ========== TECH STACK ========== -->
